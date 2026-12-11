@@ -1,0 +1,13 @@
+{
+  "model": "EfficientNetB0",
+  "feature_layer": "top_dropout",
+  "feature_count": 1280,
+  "trainable_parameters": 8981,
+  "epochs": 25,
+  "best_epoch": 17,
+  "best_validation_error": 0.067912757396698,
+  "feature_seconds": 320.2727122079814,
+  "training_seconds": 10.67683416698128,
+  "seed": 552,
+  "augmented_views_per_image": 1
+}

@@ -1,0 +1,13 @@
+{
+  "model": "VGG16",
+  "feature_layer": "fc2",
+  "feature_count": 4096,
+  "trainable_parameters": 28693,
+  "epochs": 20,
+  "best_epoch": 2,
+  "best_validation_error": 0.08068537712097168,
+  "feature_seconds": 603.0255613329937,
+  "training_seconds": 11.536616375029553,
+  "seed": 552,
+  "augmented_views_per_image": 1
+}

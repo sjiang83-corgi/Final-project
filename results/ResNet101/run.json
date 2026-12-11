@@ -1,0 +1,13 @@
+{
+  "model": "ResNet101",
+  "feature_layer": "avg_pool",
+  "feature_count": 2048,
+  "trainable_parameters": 14357,
+  "epochs": 20,
+  "best_epoch": 6,
+  "best_validation_error": 0.06448596715927124,
+  "feature_seconds": 1104.8975565829896,
+  "training_seconds": 9.665285458962899,
+  "seed": 552,
+  "augmented_views_per_image": 1
+}
