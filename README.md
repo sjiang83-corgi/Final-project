@@ -5,12 +5,13 @@ Shanglin Jiang
 ## Contents
 
 - `notebook/Jiang_Shanglin_Final_Project.ipynb`: transfer-learning implementation.
-- `data/train/` and `data/test/`: seven class folders in each split.
+- `data/seg_train/` and `data/seg_test/`: seven class folders in each split.
 - `results/`: split records, training histories, predictions, and evaluation metrics after running.
 - `requirements.txt`: dependencies for Python 3.10.
 
 ## Run
 
+Set `DATA_DIR` to the folder containing `seg_train/` and `seg_test/` (default `../data`).
 Install dependencies with `pip install -r requirements.txt`. Open the notebook with
 `notebook/` as its working directory, restart the kernel, and run all cells.
 Pretrained ImageNet weights are downloaded on the first run. Frozen features are
